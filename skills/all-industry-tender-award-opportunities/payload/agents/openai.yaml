@@ -1,0 +1,18 @@
+version: "1.1.2"
+display_name: "【免费】全行业招中标商机数据"
+display_name_en: "[Free] All-Industry Tender and Award Opportunities"
+short_description: "跨行业查招标中标，默认首页快速展示，按需核验与半年分析，免费额度边界明确"
+description: "基于世舶招投标数据 API 查询跨行业招标、中标及采购意向，默认近30天、第1页快速列表，按需核验项目；明确分析时默认近6个月并说明覆盖。保留用户指定“免费”名称，免费调用范围以新用户注册赠送额度及实时服务政策为准，不承诺永久免费、无限调用或全部行业完整覆盖。"
+default_prompt: "使用 $free-all-industry-tender-award-opportunities 查询全行业招标中标商机，优先使用随包 scripts/query_bid.py 和 references/bbiao-api-contract-v1.112.md，默认近30天第1页10条统一检索并说明范围；明确分析时默认近6个月，初始最多5页且总请求5次。按需核验，无密钥停止API调用，不要求普通用户提供接口文档，不承诺无限免费。 用户明确续页时沿用原条件仅查下一页，页大小回显0不单独阻断；核验页码和重复，不要求用户提供维护方证明。"
+examples_zh:
+  - "帮我找江苏近30天工程、货物和服务类招标中标商机，先展示第1页，并说明筛选范围、匹配依据和未核验项。"
+  - "继续查看刚才条件下的下一页，再帮我核验其中一个项目的采购范围、参与资格、有效截止和正式结果。"
+  - "分析广东全行业招中标数据；未指定时默认近6个月，说明样本、去重和金额口径，需要长期趋势时再引导扩展历史范围。"
+examples_en:
+  - "Find works, goods and services tender and award opportunities in Jiangsu from the past 30 days, starting with first-page results and explaining filters, matching evidence and unverified items."
+  - "Continue to the next page using the same filters, then verify the scope, eligibility, effective deadlines and formal outcome for one selected project."
+  - "Analyze tender and award data across industries in Guangdong, defaulting to the past six months if no period is specified, disclosing sample coverage, deduplication and amount definitions, and offering longer history only when useful."
+interface:
+  display_name: "【免费】全行业招中标商机数据"
+  short_description: "跨行业查招标中标，默认首页快速展示，按需核验与半年分析，免费额度边界明确"
+  default_prompt: "使用 $free-all-industry-tender-award-opportunities 查询全行业招标中标商机，优先使用随包 scripts/query_bid.py 和 references/bbiao-api-contract-v1.112.md，默认近30天第1页10条统一检索并说明范围；明确分析时默认近6个月，初始最多5页且总请求5次。按需核验，无密钥停止API调用，不要求普通用户提供接口文档，不承诺无限免费。 用户明确续页时沿用原条件仅查下一页，页大小回显0不单独阻断；核验页码和重复，不要求用户提供维护方证明。"
